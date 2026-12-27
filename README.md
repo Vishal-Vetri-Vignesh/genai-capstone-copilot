@@ -3,7 +3,7 @@
 An end-to-end Generative AI web application integrating **Gemini LLM API**, **Prompt Engineering**, **Retrieval-Augmented Generation (RAG)**, **External/DB Tools**, and a **Stateful Agent Loop**, deployed live on Streamlit Community Cloud.
 
 ## Live Demo
-- **Live Website**: <YOUR_STREAMLIT_APP_URL>
+- **Live Website**: <https://genai-capstone-copilot-smssvmwagu2ix9jmvmpzt5.streamlit.app/>
 
 ## Architecture Diagram
 
